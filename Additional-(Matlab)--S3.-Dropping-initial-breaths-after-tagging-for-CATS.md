@@ -1,1 +1,1 @@
-To come...https://github.com/ashleyblawas/respdetect/wiki/_new
+In some occasions you may want to drop the segment of data that immediately follows tag deployment from your analysis. This code chunk allows you to do that.
