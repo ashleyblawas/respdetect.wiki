@@ -1,11 +1,11 @@
 ---
 
 <h3 align="center">
-    Welcome to the `respdetect` Wiki! 
+    Welcome to the respdetect Wiki! 
 </h3>
 
 <p align="center">
-    The following pages will walk you through how to use the `respdetect` repository. 
+    The following pages will walk you through how to use the respdetect repository. 
 </p>
 
 ---
