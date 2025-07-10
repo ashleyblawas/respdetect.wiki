@@ -36,5 +36,5 @@ Validating that `respdetect` is working properly on your machine.
 ### S1. [Saving data for R](https://github.com/ashleyblawas/respdetect/wiki/S1.-Additional-(Matlab)-%E2%80%90-Saving-data-for-R)
 How to save the breathing data for further analysis in R.
 
-### S5. [Acoustic audits](https://github.com/ashleyblawas/respdetect/wiki/S2.-Additional-(Matlab)-%E2%80%90-Kinematic-audit-for-DTAGs-or-CATS-tags)
+### S5. [Acoustic audits](https://github.com/ashleyblawas/respdetect/wiki/S5.-Additional-(Matlab)-%E2%80%90-Acoustic-audits)
 Syntax for performing acoustic audits to validate breath detections. 
