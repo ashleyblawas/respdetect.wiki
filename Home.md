@@ -33,7 +33,7 @@ Validating that `respdetect` is working properly on your machine.
 
 #
 
-### S1. [Saving data for R](https://github.com/ashleyblawas/respdetect/wiki/S1.-Saving-data-for-R)
+### S1. [Saving data for R](https://github.com/ashleyblawas/respdetect/wiki/S1.-Additional-(Matlab)-%E2%80%90-Saving-data-for-R)
 How to save the breathing data for further analysis in R.
 
 ### S2. [Acoustic audits](https://github.com/ashleyblawas/respdetect/wiki/S2.-Acoustic-audits)
